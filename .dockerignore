@@ -1,0 +1,13 @@
+.git
+.env
+instance/
+tests/
+**/__pycache__/
+*.pyc
+*.md
+supabase/
+.github/
+deploy/
+scripts/
+start.bat
+start.ps1

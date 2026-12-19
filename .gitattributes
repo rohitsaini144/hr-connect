@@ -1,0 +1,8 @@
+# Keep Linux-only files with Linux line endings, even when they are committed from Windows.
+# (A script with Windows line endings fails on the server with "\r: command not found".)
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+Caddyfile text eol=lf
+Dockerfile text eol=lf
+*.py text eol=lf

@@ -1,0 +1,4 @@
+-r requirements.txt
+pgserver>=0.1          # throw-away PostgreSQL for tests/run_on_postgres.py
+playwright>=1.40       # browser demos and screenshots (uses the installed Chrome)
+pip-audit>=2.7         # known-vulnerability scan of the dependencies

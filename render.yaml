@@ -1,0 +1,26 @@
+# Render blueprint: New > Blueprint > pick this repository. Render asks for every value marked sync: false.
+services:
+  - type: web
+    name: hr-connect
+    runtime: docker
+    plan: starter            # paid plan on purpose: free instances sleep and lose their first requests
+    region: singapore        # pick the region closest to your Supabase project
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: HRC_ENV
+        value: production
+      - key: HRC_SECURE_COOKIES
+        value: "1"
+      - key: HRC_PROXY_HOPS    # Render puts one proxy in front of the app
+        value: "1"
+      - key: HRC_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
